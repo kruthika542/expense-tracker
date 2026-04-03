@@ -1,0 +1,19 @@
+
+
+[
+    {
+        "amount": 100.0,
+        "category": "food",
+        "description": "went out for dinner"
+    },
+    {
+        "amount": 250.0,
+        "category": "travel",
+        "description": "went to home by rapido"
+    },
+    {
+        "amount": 20.0,
+        "category": "food",
+        "description": "snacks at royal breeze"
+    }
+]
